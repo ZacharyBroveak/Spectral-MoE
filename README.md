@@ -2,6 +2,13 @@
 
 **Heterogeneous Per-Layer Expert Utilization in Dense-to-MoE Conversion**
 
+---
+
+- **December 17, 2026:** Accepted at ICLR 2027 ✅
+- **September 25, 2026:** Submitted to ICLR 2027
+
+---
+
 Spectral-MoE learns heterogeneous per-layer expert utilization under a fixed per-token budget
 for dense-to-MoE conversion, with static and dynamic allocation. This code converts
 Llama-2-7B, Llama-3-8B, and Qwen2.5-7B with uniform, static, and dynamic expert allocation.
